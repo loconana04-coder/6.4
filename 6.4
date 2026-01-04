@@ -1,0 +1,51 @@
+// initial data
+const emblemClue1 = "Eagle";
+const emblemClue2 = "Laurel";
+const emblemClue3 = 7;
+
+// Step 1 
+let locationStart = "";
+if (emblemClue1 === "Eagle")
+{
+    locationStart = "Forum";
+}
+else if (emblemClue1 === "Lion")
+{
+    locationStart = "Colosseum";
+}
+else
+{
+    locationStart = "Villa";
+}
+
+// Step 2
+if (emblemClue === "Laurel" && locationStart === "Forum")
+{
+    locationStart += " of Augustus";
+}
+else if (emblemClue2 === "Grapes" || locationStart === "Villa")
+{
+    locationStart += "of Pompey";
+}
+
+// Step 3
+switch (emblemClue3)
+{
+    case 7:
+        locationStart += " North";
+        break;
+    case 3:
+        locationStart += " South";
+        break;
+    case 9:
+        locationStart += " East";
+        break;
+    case 4:
+        locationStart += " West";
+        break;
+}
+
+/* Question
+    Answer: It is important when using double equals instead of triple 
+    equals because they mean two different things. Triple equals checks
+     the value and the type. Using double equals can lead to bad results.
